@@ -19,8 +19,8 @@
   --gold-muted: #9F8150;
   --ink: #181715;
   --ink-soft: #36332F;
-  --ink-muted: #625D56;
-  --ink-subtle: #827B72;
+  --ink-muted: #514C45;
+  --ink-subtle: #645D55;
   --white: #FFFFFF;
 
   /* Hairlines & Stitches */
@@ -99,6 +99,26 @@ img {
   height: auto;
 }
 
+picture {
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+section[id] {
+  scroll-margin-top: calc(var(--nav-height) + 1.5rem);
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -127,6 +147,12 @@ ol {
 :focus-visible {
   outline: 2px solid var(--crimson);
   outline-offset: 3px;
+}
+
+.section--crimson :focus-visible,
+.site-footer :focus-visible,
+.whatsapp-float:focus-visible {
+  outline-color: var(--gold);
 }
 
 .skip-link {
@@ -282,12 +308,12 @@ ol {
   text-align: center;
 }
 
-/* Tactile Stitched Thread Divider */
+/* Tactile Stitched Thread Divider with Woven Buta Medallion */
 .stitch-divider {
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 1.15rem;
   padding-inline: var(--gutter);
   max-width: var(--container-max);
   margin-inline: auto;
@@ -301,11 +327,46 @@ ol {
 }
 
 .stitch-divider-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background-color: var(--crimson);
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Cpath d='M14 2L18.5 9.5L26 14L18.5 18.5L14 26L9.5 18.5L2 14L9.5 9.5L14 2Z' stroke='%237B1D2C' stroke-width='1.15'/%3E%3Cpath d='M14 7L17.2 14L14 21L10.8 14L14 7Z' fill='%23C5A46D' fill-opacity='0.35' stroke='%239F8150' stroke-width='0.9'/%3E%3Ccircle cx='14' cy='14' r='2.1' fill='%237B1D2C'/%3E%3Ccircle cx='14' cy='4.6' r='1' fill='%23C5A46D'/%3E%3Ccircle cx='14' cy='23.4' r='1' fill='%23C5A46D'/%3E%3Ccircle cx='4.6' cy='14' r='1' fill='%23C5A46D'/%3E%3Ccircle cx='23.4' cy='14' r='1' fill='%23C5A46D'/%3E%3C/svg%3E");
+}
+
+/* Heritage Temple-Spire (Kumbha) Woven Border Trim */
+.temple-border-top {
+  position: relative;
+}
+
+.temple-border-top::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 11px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-position: left top;
+  background-size: 22px 11px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='11' viewBox='0 0 22 11'%3E%3Cpath d='M0 0H22V1.5L11 10.5L0 1.5V0Z' fill='%237B1D2C' fill-opacity='0.22'/%3E%3Cpath d='M11 10.5L11 7.2' stroke='%23C5A46D' stroke-width='0.8'/%3E%3C/svg%3E");
+}
+
+/* Woven Jacquard Selvedge Band (Footer & Editorial Dividers) */
+.loom-selvedge {
+  width: 100%;
+  height: 12px;
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: 36px 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12' viewBox='0 0 36 12' fill='none'%3E%3Cline x1='0' y1='1' x2='36' y2='1' stroke='%23C5A46D' stroke-opacity='0.45' stroke-width='0.8'/%3E%3Cline x1='0' y1='11' x2='36' y2='11' stroke='%23C5A46D' stroke-opacity='0.45' stroke-width='0.8'/%3E%3Cpath d='M6 6L10 2.8L14 6L10 9.2L6 6Z' stroke='%23C5A46D' stroke-opacity='0.7' stroke-width='0.9'/%3E%3Ccircle cx='10' cy='6' r='1.1' fill='%23C5A46D' fill-opacity='0.75'/%3E%3Cpath d='M22 6L26 2.8L30 6L26 9.2L22 6Z' stroke='%237B1D2C' stroke-opacity='0.85' stroke-width='0.9'/%3E%3Ccircle cx='26' cy='6' r='1.1' fill='%23C5A46D' fill-opacity='0.75'/%3E%3Ccircle cx='18' cy='6' r='1' fill='%23C5A46D' fill-opacity='0.5'/%3E%3Ccircle cx='0' cy='6' r='1' fill='%23C5A46D' fill-opacity='0.5'/%3E%3Ccircle cx='36' cy='6' r='1' fill='%23C5A46D' fill-opacity='0.5'/%3E%3C/svg%3E");
 }
 
 /* Editorial Metadata Ledger (Signature Poster Bottom Strip) */
@@ -355,33 +416,87 @@ ol {
   margin-top: 0.15rem;
 }
 
-/* Sample & Placeholder Notes */
+/* Sample, Editorial & Story Cards */
 .editorial-note {
-  font-size: 0.78rem;
-  letter-spacing: 0.03em;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
   color: var(--ink-subtle);
-  border-left: 1.5px dashed var(--crimson);
+  border-left: 1.5px dashed var(--gold-muted);
   padding-left: 0.9rem;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
-.placeholder-box {
-  border: 1px dashed var(--crimson);
+.editorial-story-card {
+  border: 1px solid var(--line-stone);
+  border-top: 2px solid var(--gold);
   background-color: var(--parchment-light);
   padding: clamp(1.5rem, 3vw, 2.25rem);
+  box-shadow: var(--shadow-card);
+  position: relative;
 }
 
-.placeholder-tag {
-  display: inline-block;
-  font-size: 0.64rem;
+.editorial-story-card--crimson {
+  border-top-color: var(--crimson);
+}
+
+.editorial-story-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--crimson);
-  border: 1px solid rgba(123, 29, 44, 0.3);
-  padding: 0.25rem 0.65rem;
-  margin-bottom: 0.9rem;
-  background: var(--parchment);
+  margin-bottom: 0.85rem;
+}
+
+.editorial-story-tag::before {
+  content: '';
+  width: 16px;
+  border-top: 1.5px dashed var(--gold-muted);
+}
+
+.editorial-story-signoff {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--crimson);
+  margin-top: 1rem;
+}
+
+.editorial-story-meta {
+  font-size: 0.78rem;
+  color: var(--ink-subtle);
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--line-stone);
+}
+
+/* Accessible Floating Toast */
+.site-toast {
+  position: fixed;
+  left: clamp(1rem, 2.2vw, 1.65rem);
+  bottom: calc(clamp(1rem, 2.2vw, 1.65rem) + env(safe-area-inset-bottom, 0px));
+  z-index: 2100;
+  max-width: min(390px, calc(100vw - 5.75rem));
+  background: var(--ink);
+  color: var(--parchment-light);
+  border: 1px solid rgba(197, 164, 109, 0.55);
+  padding: 0.85rem 1.15rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  box-shadow: var(--shadow-float);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.3s var(--ease-editorial), visibility 0.3s var(--ease-editorial), transform 0.3s var(--ease-editorial);
+}
+
+.site-toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
 
 /* --------------------------------------------------------------------------
@@ -851,11 +966,24 @@ ol {
   background-color: var(--parchment-deep);
 }
 
+.hero-primary-frame-inner picture,
+.collection-media picture,
+.showcase-media-inner picture,
+.gallery-item picture,
+.story-media picture,
+.wide-feature-image picture,
+.craft-img-primary picture,
+.craft-img-secondary picture,
+.hero-swatch-card picture {
+  width: 100%;
+  height: 100%;
+}
+
 .hero-primary-frame-inner img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 74% 18%;
+  object-position: 74% 16%;
   transform: scale(1.03);
   transition: transform 1.4s var(--ease-editorial);
 }
@@ -1027,13 +1155,32 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   8. Editorial Philosophy Statement Strip
+   8. Editorial Philosophy Statement Strip (with Subtle Woven Buta Field)
    -------------------------------------------------------------------------- */
 .statement-band {
-  padding-block: clamp(3.75rem, 7vw, 6rem);
+  padding-block: clamp(4rem, 7.5vw, 6.25rem);
   background-color: var(--parchment-light);
   border-top: 1px solid var(--line-stone);
   border-bottom: 1px solid var(--line-stone);
+  position: relative;
+  overflow: hidden;
+  /* Delicate handloom buta medallion pattern subtly woven into the ivory field */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none'%3E%3Cg opacity='0.065'%3E%3Cpath d='M60 44L66 54L76 60L66 66L60 76L54 66L44 60L54 54L60 44Z' stroke='%237B1D2C' stroke-width='1.1'/%3E%3Ccircle cx='60' cy='60' r='3' fill='%237B1D2C'/%3E%3Ccircle cx='60' cy='38' r='1.3' fill='%237B1D2C'/%3E%3Ccircle cx='60' cy='82' r='1.3' fill='%237B1D2C'/%3E%3Ccircle cx='38' cy='60' r='1.3' fill='%237B1D2C'/%3E%3Ccircle cx='82' cy='60' r='1.3' fill='%237B1D2C'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
+
+.statement-band::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 11px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-position: left bottom;
+  background-size: 22px 11px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='11' viewBox='0 0 22 11'%3E%3Cpath d='M0 11H22V9.5L11 0.5L0 9.5V11Z' fill='%237B1D2C' fill-opacity='0.2'/%3E%3C/svg%3E");
 }
 
 .statement-quote {
@@ -1112,7 +1259,7 @@ ol {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: 50% 14%;
   transition: transform 0.9s var(--ease-editorial);
 }
 
@@ -1155,10 +1302,28 @@ ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
   padding-top: 1rem;
   margin-top: 0.25rem;
   border-top: 1px dashed var(--line-stitch);
+}
+
+.card-catalog-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.text-link--crimson {
+  color: var(--crimson);
+  border-bottom-color: var(--gold-muted);
+}
+
+.text-link--crimson:hover {
+  color: var(--crimson-dark);
+  border-bottom-color: var(--crimson);
 }
 
 .card-catalog-label {
@@ -1237,6 +1402,39 @@ ol {
   border-top: 1px dashed var(--line-stitch);
 }
 
+/* Woven Craft Notes — Inspired by Editorial Textile Spec Annotations */
+.craft-spec-ledger {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.35rem;
+  margin-block: 1.5rem 2rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--parchment-light);
+  border: 1px solid var(--line-stone);
+  border-left: 2.5px solid var(--crimson);
+}
+
+.craft-spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.craft-spec-label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.craft-spec-text {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  margin-bottom: 0 !important;
+}
+
 .craft-pillar-item h3 {
   font-family: var(--font-serif);
   font-style: italic;
@@ -1281,11 +1479,24 @@ ol {
 }
 
 .pillar-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--crimson);
+}
+
+.pillar-num::before {
+  content: '';
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M6 1L11 6L6 11L1 6L6 1Z' stroke='%237B1D2C' stroke-width='1.1'/%3E%3Ccircle cx='6' cy='6' r='1.5' fill='%23C5A46D'/%3E%3C/svg%3E");
 }
 
 .pillar-card h3 {
@@ -1323,20 +1534,53 @@ ol {
   flex-direction: column;
   width: 100%;
   text-align: left;
-  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-base);
 }
 
 .gallery-item:hover {
   border-color: var(--crimson);
   box-shadow: var(--shadow-card);
+  transform: translateY(-3px);
 }
 
 .gallery-item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: 50% 15%;
   transition: transform 0.9s var(--ease-editorial);
+}
+
+.gallery-item--landscape img {
+  object-position: 50% 50%;
+}
+
+.gallery-inspect-pill {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.6rem;
+  background: rgba(245, 243, 238, 0.9);
+  border: 1px solid var(--line-stone);
+  color: var(--ink);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.88;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-item:hover .gallery-inspect-pill,
+.gallery-item:focus-visible .gallery-inspect-pill {
+  background: var(--crimson);
+  border-color: var(--crimson);
+  color: var(--parchment-light);
+  opacity: 1;
 }
 
 .gallery-item:hover img,
@@ -1421,11 +1665,11 @@ ol {
   inset: 0;
   z-index: 2000;
   background: rgba(24, 23, 21, 0.92);
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(1rem, 4vw, 3rem);
+  padding: clamp(0.75rem, 3.5vw, 2.5rem);
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.35s var(--ease-editorial), visibility 0.35s var(--ease-editorial);
@@ -1438,34 +1682,141 @@ ol {
 
 .lightbox-dialog {
   position: relative;
-  max-width: 1040px;
+  max-width: 1100px;
   width: 100%;
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+  display: flex;
+  flex-direction: column;
   background: var(--parchment-light);
+  border: 1px solid rgba(197, 164, 109, 0.38);
+  max-height: 90svh;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+  transform: scale(0.96) translateY(10px);
+  transition: transform 0.4s var(--ease-editorial);
+}
+
+.lightbox.is-open .lightbox-dialog {
+  transform: scale(1) translateY(0);
+}
+
+.lightbox-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem;
+  background: var(--parchment);
+  border-bottom: 1px solid var(--line-stone);
+  flex-shrink: 0;
+}
+
+.lightbox-counter {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.lightbox-top-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lightbox-icon-btn {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--parchment-light);
+  color: var(--ink);
   border: 1px solid var(--line-stone);
-  max-height: 88vh;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.lightbox-icon-btn:hover,
+.lightbox-icon-btn[aria-pressed="true"] {
+  background: var(--crimson);
+  color: var(--parchment-light);
+  border-color: var(--crimson);
+}
+
+.lightbox-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  min-height: 0;
+  flex: 1;
   overflow: hidden;
 }
 
 .lightbox-image-wrap {
+  position: relative;
   background: #171513;
   display: flex;
   align-items: center;
   justify-content: center;
-  max-height: 88vh;
   overflow: hidden;
+  min-height: 360px;
+}
+
+.lightbox-picture {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.22s ease;
+}
+
+.lightbox-image-wrap.is-switching .lightbox-picture {
+  opacity: 0.15;
 }
 
 .lightbox-image-wrap img {
-  max-height: 88vh;
+  max-height: calc(90svh - 56px);
   width: 100%;
   height: 100%;
   object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.45s var(--ease-editorial);
 }
 
+.lightbox-image-wrap.is-zoomed {
+  overflow: auto;
+}
+
+.lightbox-image-wrap.is-zoomed img {
+  transform: scale(1.6);
+  cursor: zoom-out;
+}
+
+.lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(24, 23, 21, 0.68);
+  color: var(--parchment-light);
+  border: 1px solid rgba(197, 164, 109, 0.45);
+  z-index: 4;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.lightbox-arrow:hover {
+  background: var(--crimson);
+  border-color: var(--crimson);
+}
+
+.lightbox-arrow--prev { left: 0.85rem; }
+.lightbox-arrow--next { right: 0.85rem; }
+
 .lightbox-panel {
-  padding: clamp(1.5rem, 3vw, 2.5rem);
+  padding: clamp(1.35rem, 2.8vw, 2.25rem);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1476,36 +1827,73 @@ ol {
 .lightbox-meta-title {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 1.85rem;
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
   font-weight: 600;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.7rem;
   color: var(--ink);
+  line-height: 1.15;
 }
 
 .lightbox-meta-desc {
   font-size: 0.92rem;
   color: var(--ink-muted);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.1rem;
+  line-height: 1.68;
 }
 
-.lightbox-close {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  z-index: 10;
-  width: 40px;
-  height: 40px;
+.lightbox-studio-note {
+  font-size: 0.78rem;
+  color: var(--ink-subtle);
+  border-left: 1.5px dashed var(--gold-muted);
+  padding-left: 0.8rem;
+  margin-bottom: 1.35rem;
+  line-height: 1.55;
+}
+
+.lightbox-cta-group {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--parchment-light);
-  color: var(--ink);
-  border: 1px solid var(--line-stone);
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 
-.lightbox-close:hover {
-  background: var(--crimson);
-  color: var(--parchment-light);
+.lightbox-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.lightbox-thumbs {
+  display: flex;
+  gap: 0.45rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+  scrollbar-width: thin;
+}
+
+.lightbox-thumb {
+  width: 48px;
+  height: 58px;
+  flex-shrink: 0;
+  padding: 2px;
+  border: 1.5px solid var(--line-stone);
+  background: var(--parchment);
+  opacity: 0.62;
+  transition: opacity 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.lightbox-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+}
+
+.lightbox-thumb:hover {
+  opacity: 0.9;
+}
+
+.lightbox-thumb.is-active {
+  opacity: 1;
   border-color: var(--crimson);
 }
 
@@ -1513,7 +1901,7 @@ ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 1.15rem;
+  padding-top: 0.9rem;
   border-top: 1px dashed var(--line-stitch);
 }
 
@@ -1534,26 +1922,45 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   13. Call To Action Band
+   13. Call To Action Band (with Heritage Temple-Spire Selvedge)
    -------------------------------------------------------------------------- */
 .cta-band {
   text-align: center;
-  padding-block: clamp(4.75rem, 8.5vw, 7.5rem);
+  padding-block: clamp(5rem, 8.5vw, 7.75rem);
   position: relative;
+  overflow: hidden;
+  /* Subtle woven geometric medallions in warm gold across crimson silk */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='136' height='136' viewBox='0 0 136 136' fill='none'%3E%3Cg opacity='0.08'%3E%3Cpath d='M68 50L75 61L86 68L75 75L68 86L61 75L50 68L61 61L68 50Z' stroke='%23C5A46D' stroke-width='1'/%3E%3Ccircle cx='68' cy='68' r='2.5' fill='%23C5A46D'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 136px 136px;
 }
 
 .cta-band::before,
 .cta-band::after {
   content: '';
   position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(88%, 1160px);
-  border-top: 1px dashed rgba(197, 164, 109, 0.48);
+  left: 0;
+  right: 0;
+  height: 12px;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: 24px 12px;
 }
 
-.cta-band::before { top: 1.85rem; }
-.cta-band::after { bottom: 1.85rem; }
+.cta-band::before {
+  top: 0;
+  height: 14px;
+  background-size: 26px 14px;
+  background-position: left top;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='14' viewBox='0 0 26 14'%3E%3Cpath d='M0 0H26V2L13 12.5L0 2V0Z' fill='%23C5A46D' fill-opacity='0.22'/%3E%3Cpath d='M0 2L13 12.5L26 2' fill='none' stroke='%23C5A46D' stroke-opacity='0.65' stroke-width='0.95'/%3E%3Ccircle cx='13' cy='5.5' r='1.1' fill='%23C5A46D' fill-opacity='0.8'/%3E%3C/svg%3E");
+}
+
+.cta-band::after {
+  bottom: 0;
+  height: 14px;
+  background-size: 26px 14px;
+  background-position: left bottom;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='14' viewBox='0 0 26 14'%3E%3Cpath d='M0 14H26V12L13 1.5L0 12V14Z' fill='%23181715'/%3E%3Cpath d='M0 12L13 1.5L26 12' fill='none' stroke='%23C5A46D' stroke-opacity='0.65' stroke-width='0.95'/%3E%3C/svg%3E");
+}
 
 .cta-band h2 {
   margin-bottom: 0.95rem;
@@ -1576,18 +1983,21 @@ ol {
    14. Collections Page
    -------------------------------------------------------------------------- */
 .filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem 1.5rem;
-  align-items: center;
-  padding-block: 1.15rem;
+  padding-block: 1rem;
   border-top: 1px dashed var(--line-stitch);
   border-bottom: 1px solid var(--line-stone);
-  background: rgba(245, 243, 238, 0.95);
+  background: rgba(245, 243, 238, 0.96);
   backdrop-filter: blur(8px);
   position: sticky;
   top: 70px;
   z-index: 90;
+}
+
+.filter-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.75rem;
+  align-items: center;
 }
 
 .filter-btn {
@@ -1596,8 +2006,11 @@ ol {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-muted);
-  padding: 0.45rem 0;
+  padding: 0.48rem 0;
   border-bottom: 1.5px solid transparent;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.25s ease, border-color 0.25s ease;
 }
 
 .filter-btn:hover,
@@ -1609,6 +2022,7 @@ ol {
 .showcase-section {
   padding-block: clamp(4rem, 7vw, 6.25rem);
   border-bottom: 1px solid var(--line-stone);
+  scroll-margin-top: calc(var(--nav-height) + 4.5rem);
 }
 
 .showcase-section.is-hidden {
@@ -1643,7 +2057,7 @@ ol {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: 50% 14%;
   transition: transform 0.9s var(--ease-editorial);
 }
 
@@ -1722,20 +2136,33 @@ ol {
 .story-chapter--reverse .story-media { order: 2; }
 
 .story-media {
+  position: relative;
   background: var(--parchment-light);
   border: 1px solid var(--line-stone);
   padding: 0.75rem;
   box-shadow: var(--shadow-card);
 }
 
+.story-media-inner {
+  overflow: hidden;
+  background: var(--parchment-deep);
+}
+
 .story-media img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: 50% 50%;
+  transition: transform 0.9s var(--ease-editorial);
+}
+
+.story-media:hover img {
+  transform: scale(1.03);
 }
 
 .story-media--portrait img {
   aspect-ratio: 3 / 4;
+  object-position: 50% 15%;
 }
 
 .story-body h2,
@@ -1748,11 +2175,49 @@ ol {
   margin-bottom: 1.15rem;
 }
 
+.journey-stage-wrap {
+  position: relative;
+  margin-top: 2.75rem;
+}
+
+/* Winding Silk Craft Thread Connecting the 4 Atelier Stages */
+.journey-thread-track {
+  position: relative;
+  width: 100%;
+  height: 44px;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.journey-thread-track svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.journey-thread-line {
+  stroke: var(--crimson);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+  fill: none;
+  opacity: 0.78;
+}
+
+.journey-thread-node {
+  fill: var(--parchment-light);
+  stroke: var(--crimson);
+  stroke-width: 1.6;
+}
+
+.journey-thread-node-core {
+  fill: var(--gold);
+}
+
 .journey-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.35rem;
-  margin-top: 3rem;
 }
 
 .journey-step {
@@ -1763,6 +2228,38 @@ ol {
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.journey-step:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+  border-color: rgba(123, 29, 44, 0.32);
+}
+
+.journey-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.journey-step-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--parchment);
+  border: 1px dashed rgba(123, 29, 44, 0.42);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--crimson);
+  flex-shrink: 0;
+}
+
+.journey-step-icon svg {
+  width: 16px;
+  height: 16px;
 }
 
 .journey-step-num {
@@ -1800,6 +2297,7 @@ ol {
   width: 100%;
   aspect-ratio: 16 / 8.5;
   object-fit: cover;
+  object-position: 50% 34%;
 }
 
 .about-split {
@@ -2015,6 +2513,20 @@ ol {
   background-color: var(--ink);
   color: rgba(245, 243, 238, 0.78);
   padding-top: clamp(4.25rem, 7vw, 6rem);
+  position: relative;
+}
+
+.site-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 12px;
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: 36px 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12' viewBox='0 0 36 12' fill='none'%3E%3Cline x1='0' y1='11' x2='36' y2='11' stroke='%23C5A46D' stroke-opacity='0.32' stroke-width='0.8'/%3E%3Cpath d='M6 6L10 2.8L14 6L10 9.2L6 6Z' stroke='%23C5A46D' stroke-opacity='0.65' stroke-width='0.9'/%3E%3Ccircle cx='10' cy='6' r='1.1' fill='%23C5A46D' fill-opacity='0.75'/%3E%3Cpath d='M22 6L26 2.8L30 6L26 9.2L22 6Z' stroke='%237B1D2C' stroke-width='0.95'/%3E%3Ccircle cx='26' cy='6' r='1.1' fill='%23C5A46D' fill-opacity='0.75'/%3E%3Ccircle cx='18' cy='6' r='0.9' fill='%23C5A46D' fill-opacity='0.45'/%3E%3C/svg%3E");
 }
 
 .footer-grid {
@@ -2105,6 +2617,18 @@ ol {
   color: var(--gold);
 }
 
+.social-pill[data-instagram-pending="true"] {
+  border-style: dashed;
+  opacity: 0.85;
+}
+
+.contact-inline-note {
+  font-size: 0.84rem;
+  color: var(--ink-subtle);
+  margin-top: 0.3rem;
+  line-height: 1.55;
+}
+
 .footer-bottom {
   padding-block: 1.55rem;
   display: flex;
@@ -2121,22 +2645,29 @@ ol {
    -------------------------------------------------------------------------- */
 .whatsapp-float {
   position: fixed;
-  right: clamp(1rem, 2.2vw, 1.65rem);
-  bottom: clamp(1rem, 2.2vw, 1.65rem);
+  right: calc(clamp(1rem, 2.2vw, 1.65rem) + env(safe-area-inset-right, 0px));
+  bottom: calc(clamp(1rem, 2.2vw, 1.65rem) + env(safe-area-inset-bottom, 0px));
   z-index: 950;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0;
-  min-width: 50px;
-  height: 50px;
+  min-width: 52px;
+  height: 52px;
   border-radius: 999px;
   background-color: var(--crimson);
   color: var(--parchment-light);
-  border: 1px solid rgba(197, 164, 109, 0.6);
-  padding: 0 0.85rem;
+  border: 1px solid rgba(197, 164, 109, 0.65);
+  padding: 0 0.88rem;
   box-shadow: var(--shadow-float);
-  transition: transform var(--transition-base), background-color var(--transition-base), gap var(--transition-base), padding var(--transition-base);
+  transition: transform var(--transition-base), background-color var(--transition-base), gap var(--transition-base), padding var(--transition-base), opacity 0.25s ease, visibility 0.25s ease;
+}
+
+body.nav-open .whatsapp-float,
+body.lightbox-open .whatsapp-float {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .whatsapp-float:hover,
@@ -2144,12 +2675,12 @@ ol {
   background-color: var(--crimson-dark);
   transform: translateY(-3px);
   gap: 0.6rem;
-  padding: 0 1.2rem;
+  padding: 0 1.25rem;
 }
 
 .whatsapp-float svg {
-  width: 20px;
-  height: 20px;
+  width: 21px;
+  height: 21px;
   flex-shrink: 0;
   color: var(--gold);
 }
@@ -2168,7 +2699,7 @@ ol {
 
 .whatsapp-float:hover .whatsapp-float-label,
 .whatsapp-float:focus-visible .whatsapp-float-label {
-  max-width: 180px;
+  max-width: 230px;
   opacity: 1;
 }
 
@@ -2210,6 +2741,7 @@ ol {
   .pillar-card:nth-child(1),
   .pillar-card:nth-child(2) { border-bottom: 1px solid var(--line-stone); }
   .journey-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .journey-thread-track { display: none; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -2247,10 +2779,17 @@ ol {
   }
 
   .hero-swatch-card {
+    top: auto;
     left: auto;
     right: 0.75rem;
     bottom: -1.15rem;
     width: 132px;
+  }
+
+  .mobile-nav {
+    justify-content: flex-start;
+    overflow-y: auto;
+    padding: calc(var(--nav-height) + 2rem) var(--gutter) calc(2.5rem + env(safe-area-inset-bottom, 0px));
   }
 
   .showcase-layout--reverse .showcase-media,
@@ -2277,7 +2816,7 @@ ol {
     grid-column: span 12;
     grid-row: auto;
     min-height: 0;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 16 / 11;
   }
 
   .gallery-item--wide-top,
@@ -2290,29 +2829,87 @@ ol {
     aspect-ratio: 4 / 5;
   }
 
-  .lightbox-dialog {
-    grid-template-columns: 1fr;
-    max-height: 92vh;
+  .gallery-item--landscape {
+    aspect-ratio: 4 / 3;
   }
 
-  .lightbox-image-wrap { max-height: 50vh; }
+  .lightbox-dialog {
+    max-height: 92svh;
+  }
+
+  .lightbox-stage {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+
+  .lightbox-image-wrap {
+    min-height: 240px;
+    max-height: 46svh;
+  }
+
+  .lightbox-image-wrap img {
+    max-height: 46svh;
+  }
+
+  .lightbox-panel {
+    overflow-y: visible;
+  }
 }
 
 @media (max-width: 720px) {
   :root {
-    --nav-height: 70px;
+    --nav-height: 68px;
+    --section-pad: clamp(3.5rem, 9vw, 5rem);
+  }
+
+  .site-header.is-scrolled {
+    height: 64px;
   }
 
   .poster-hero {
     min-height: auto;
-    padding-top: calc(var(--nav-height) + 1.75rem);
-    padding-bottom: 2.5rem;
+    padding-top: calc(var(--nav-height) + 1.5rem);
+    padding-bottom: 2.25rem;
+  }
+
+  .poster-hero-stage {
+    gap: 2rem;
+    padding-block: 0.75rem;
   }
 
   .hero-kicker-strip {
     flex-wrap: wrap;
-    gap: 0.65rem 1rem;
-    margin-bottom: 1rem;
+    gap: 0.55rem 0.9rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-copy .whisper-sub {
+    margin-bottom: 1.55rem;
+  }
+
+  .hero-actions {
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 170px;
+    min-height: 48px;
+    padding-inline: 1.25rem;
+  }
+
+  .hero-primary-frame-inner {
+    aspect-ratio: 4 / 3;
+  }
+
+  .hero-primary-frame-inner img {
+    object-position: 78% 12%;
+  }
+
+  .hero-frame-caption {
+    font-size: 0.58rem;
+    gap: 0.5rem;
+    flex-wrap: wrap;
   }
 
   .hero-swatch-card {
@@ -2320,12 +2917,22 @@ ol {
   }
 
   .hero-ledger-wrap {
-    padding-right: 3.75rem;
+    padding-right: 0;
+    margin-top: 1.75rem;
+  }
+
+  .wide-feature-image img {
+    aspect-ratio: 4 / 3;
+    object-position: 50% 24%;
   }
 
   .collections-editorial-grid {
     grid-template-columns: 1fr;
-    gap: 2.25rem;
+    gap: 2rem;
+  }
+
+  .collection-media {
+    aspect-ratio: 4 / 5;
   }
 
   .collection-card:nth-child(even) {
@@ -2338,6 +2945,7 @@ ol {
   }
 
   .craft-pillars-mini,
+  .craft-spec-ledger,
   .pillars-grid,
   .journey-grid,
   .form-grid,
@@ -2354,6 +2962,85 @@ ol {
     border-bottom: none;
   }
 
+  .gallery-overlay {
+    opacity: 1;
+    background: linear-gradient(180deg, transparent 54%, rgba(24, 23, 21, 0.78) 100%);
+  }
+
+  .gallery-inspect-pill {
+    padding: 0.3rem 0.55rem;
+    font-size: 0.56rem;
+  }
+
+  .filter-bar {
+    top: 64px;
+    padding-block: 0.7rem;
+  }
+
+  .filter-bar-inner {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 1.25rem;
+    padding-bottom: 0.15rem;
+  }
+
+  .filter-bar-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 0.1rem;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .showcase-section {
+    padding-block: 3.25rem;
+    scroll-margin-top: calc(var(--nav-height) + 4rem);
+  }
+
+  .showcase-actions .btn,
+  .cta-actions .btn {
+    min-height: 46px;
+  }
+
+  .site-footer {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .whatsapp-float:hover,
+  .whatsapp-float:focus-visible {
+    gap: 0;
+    padding: 0;
+  }
+
+  .whatsapp-float-label {
+    display: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .brand-name {
+    font-size: 0.92rem;
+    letter-spacing: 0.16em;
+  }
+
+  .brand-sub {
+    font-size: 0.72rem;
+  }
+
+  .gallery-item--tall-left,
   .gallery-item--wide-top,
   .gallery-item--mid-a,
   .gallery-item--mid-b,
@@ -2363,22 +3050,30 @@ ol {
     grid-column: span 12;
   }
 
-  .gallery-overlay {
-    opacity: 1;
-    background: linear-gradient(180deg, transparent 58%, rgba(24, 23, 21, 0.72) 100%);
+  .gallery-item--tall-left,
+  .gallery-item--mid-a,
+  .gallery-item--mid-b,
+  .gallery-item--bottom-a,
+  .gallery-item--bottom-c {
+    aspect-ratio: 4 / 5;
   }
 
-  .filter-bar {
-    top: 70px;
-    gap: 0.5rem 1rem;
+  .gallery-item--wide-top,
+  .gallery-item--bottom-b {
+    aspect-ratio: 4 / 3;
   }
 
-  .whatsapp-float {
-    padding: 0.82rem;
-    border-radius: 50%;
+  .showcase-actions .btn,
+  .cta-actions .btn {
+    width: 100%;
   }
 
-  .whatsapp-float-label {
-    display: none;
+  .lightbox-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .lightbox-cta-group .btn {
+    width: 100%;
   }
 }

@@ -4,13 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Collections — IRA THREADS | Luxury Indian Fashion Boutique, Hyderabad</title>
-  <meta name="description" content="Explore curated Indian ethnic wear collections at IRA THREADS in Madhapur, Hyderabad — designer blouses, festive &amp; contemporary ethnic wear, lehengas, occasion ensembles, and custom creations." />
+  <meta name="description" content="Explore curated Indian ethnic wear collections at IRA THREADS in Madhapur, Hyderabad — designer blouses, festive &amp; half-saree ensembles, contemporary styling, lehengas, and custom creations." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#7B1D2C" />
+  <meta property="og:site_name" content="IRA THREADS" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Collections — IRA THREADS | Madhapur, Hyderabad" />
+  <meta property="og:description" content="Designer blouses, festive half-sarees, contemporary ethnic silhouettes, occasion lehengas, and bespoke custom creations tailored in Hyderabad." />
+  <meta property="og:image" content="assets/images/collection-lehenga.jpg" />
+  <meta property="og:image:alt" content="IRA THREADS curated Indian ethnic wear collections" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Collections — IRA THREADS | Luxury Indian Fashion Boutique" />
+  <meta name="twitter:description" content="Explore bespoke designer blouses, festive half-sarees, lehengas, and custom creations at IRA THREADS." />
+  <meta name="twitter:image" content="assets/images/collection-lehenga.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Collections — IRA THREADS",
+      "description": "Curated Indian ethnic wear collections in Madhapur, Hyderabad including Designer Blouses, Festive & Half-Sarees, Contemporary Ethnic Wear, Lehengas & Occasion Wear, and Custom Creations."
+    }
+  </script>
 </head>
-<body>
+<body data-page-context="featured-collections">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Minimalist Gallery Header -->
@@ -37,7 +59,7 @@
       </nav>
 
       <div class="nav-right-group">
-        <a href="#" class="nav-cta" data-whatsapp>
+        <a href="#" class="nav-cta" data-whatsapp data-whatsapp-dynamic>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
             <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.3.2.3.6.1.9l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.3-.2.7-.2.9.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3.1-.1a9.1 9.1 0 0 1-3.4-3.4c-.6-1.2-.6-2.3-.1-3.2Z" />
@@ -71,14 +93,14 @@
       </ul>
     </nav>
     <div class="mobile-nav-footer">
-      <a href="#" class="btn btn--primary" data-whatsapp>Enquire on WhatsApp</a>
+      <a href="#" class="btn btn--primary" data-whatsapp data-whatsapp-context="featured-collections">Enquire on WhatsApp</a>
       <p class="mobile-nav-location">Madhapur, Hyderabad · Telangana, India</p>
     </div>
   </div>
 
   <main id="main-content">
     <!-- Gallery Poster Page Hero -->
-    <section class="page-hero">
+    <section class="page-hero" data-wa-section="featured-collections">
       <div class="container page-hero-grid">
         <div>
           <span class="editorial-tag">The Curated Edit</span>
@@ -97,37 +119,44 @@
 
     <!-- Category Filter Bar -->
     <div class="filter-bar" role="region" aria-label="Filter collections by category">
-      <div class="container" style="display: flex; flex-wrap: wrap; gap: 0.75rem 1.85rem; align-items: center;">
+      <div class="container filter-bar-inner">
         <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Collections</button>
         <button type="button" class="filter-btn" data-filter="blouses" aria-pressed="false">Designer Blouses</button>
         <button type="button" class="filter-btn" data-filter="ethnic" aria-pressed="false">Ethnic &amp; Festive</button>
         <button type="button" class="filter-btn" data-filter="contemporary" aria-pressed="false">Contemporary Styling</button>
         <button type="button" class="filter-btn" data-filter="lehengas" aria-pressed="false">Lehengas &amp; Bridal</button>
-        <button type="button" class="filter-btn" data-filter="custom" aria-pressed="false">Custom Designs</button>
+        <button type="button" class="filter-btn" data-filter="custom" aria-pressed="false">Custom Creations</button>
       </div>
+      <div id="filter-status" class="sr-only" aria-live="polite"></div>
     </div>
 
     <!-- 01: Designer Blouses -->
-    <section class="showcase-section" id="designer-blouses" data-collection-group="blouses" aria-labelledby="cat-blouses">
+    <section class="showcase-section" id="designer-blouses" data-collection-group="blouses" data-wa-section="designer-blouses" aria-labelledby="cat-blouses">
       <div class="container">
         <div class="showcase-layout reveal">
           <div class="showcase-media">
             <div class="showcase-media-inner">
-              <img
-                src="assets/images/collection-blouses.jpg"
-                alt="Sample editorial portrait showcasing a deep burgundy raw silk designer blouse with antique gold hand embroidery"
-                loading="lazy"
-                width="810"
-                height="1080"
-              />
+              <picture>
+                <source srcset="assets/images/collection-blouses.webp" type="image/webp" />
+                <img
+                  src="assets/images/collection-blouses.jpg"
+                  alt="Deep burgundy raw silk designer blouse accented with antique gold hand embroidery along the neckline and sleeves"
+                  loading="eager"
+                  decoding="async"
+                  width="810"
+                  height="1080"
+                />
+              </picture>
             </div>
             <button
               type="button"
               class="showcase-media-zoom"
               data-lightbox
               data-src="assets/images/collection-blouses.jpg"
+              data-src-webp="assets/images/collection-blouses.webp"
               data-title="Designer Blouse Collections"
               data-category="01 · Designer Blouses"
+              data-service="designer-blouses"
               data-desc="Bespoke sculpted silhouettes crafted with fine necklines, intricate hand embroidery, and tailored fit."
             >
               Inspect Closer
@@ -154,11 +183,11 @@
                 href="#"
                 class="btn btn--primary"
                 data-whatsapp
-                data-whatsapp-message="Hello IRA THREADS! I would like to enquire about your Designer Blouse collections and custom tailoring."
+                data-whatsapp-context="designer-blouses"
               >
                 Enquire About Blouses
               </a>
-              <a href="contact.html" class="btn btn--outline">Book a Consultation</a>
+              <a href="contact.html?service=designer-blouses" class="btn btn--outline">Book a Consultation</a>
             </div>
           </div>
         </div>
@@ -166,26 +195,32 @@
     </section>
 
     <!-- 02: Festive & Half-Saree Collections -->
-    <section class="showcase-section section--paper" id="ethnic-festive" data-collection-group="ethnic" aria-labelledby="cat-ethnic">
+    <section class="showcase-section section--paper" id="ethnic-festive" data-collection-group="ethnic" data-wa-section="ethnic-festive" aria-labelledby="cat-ethnic">
       <div class="container">
         <div class="showcase-layout showcase-layout--reverse reveal">
           <div class="showcase-media">
             <div class="showcase-media-inner">
-              <img
-                src="assets/images/collection-ethnic.jpg"
-                alt="Sample editorial photograph of a South Indian silk half-saree in warm ivory and muted champagne gold paired with a burgundy blouse"
-                loading="lazy"
-                width="864"
-                height="1152"
-              />
+              <picture>
+                <source srcset="assets/images/collection-ethnic.webp" type="image/webp" />
+                <img
+                  src="assets/images/collection-ethnic.jpg"
+                  alt="South Indian silk half-saree in warm ivory and muted champagne gold paired with a contrasting burgundy blouse"
+                  loading="lazy"
+                  decoding="async"
+                  width="864"
+                  height="1152"
+                />
+              </picture>
             </div>
             <button
               type="button"
               class="showcase-media-zoom"
               data-lightbox
               data-src="assets/images/collection-ethnic.jpg"
+              data-src-webp="assets/images/collection-ethnic.webp"
               data-title="Festive &amp; Half-Saree Edit"
               data-category="02 · Ethnic &amp; Festive Wear"
+              data-service="half-sarees-festive"
               data-desc="Luminous handwoven silk half-sarees and festive ethnic ensembles designed for timeless celebrations."
             >
               Inspect Closer
@@ -212,11 +247,11 @@
                 href="#"
                 class="btn btn--primary"
                 data-whatsapp
-                data-whatsapp-message="Hello IRA THREADS! I would like to enquire about your Ethnic & Festive Wear and Half-Saree collections."
+                data-whatsapp-context="ethnic-festive"
               >
                 Enquire About Festive Wear
               </a>
-              <a href="contact.html" class="btn btn--outline">Discuss Your Occasion</a>
+              <a href="contact.html?service=half-sarees-festive" class="btn btn--outline">Discuss Your Occasion</a>
             </div>
           </div>
         </div>
@@ -224,26 +259,32 @@
     </section>
 
     <!-- 03: Contemporary Ethnic Wear -->
-    <section class="showcase-section" id="contemporary-ethnic" data-collection-group="contemporary" aria-labelledby="cat-contemporary">
+    <section class="showcase-section" id="contemporary-ethnic" data-collection-group="contemporary" data-wa-section="contemporary-ethnic" aria-labelledby="cat-contemporary">
       <div class="container">
         <div class="showcase-layout reveal">
           <div class="showcase-media">
             <div class="showcase-media-inner">
-              <img
-                src="assets/images/gallery-contemporary.jpg"
-                alt="Sample editorial portrait of a modern warm ivory embroidered silk contemporary ethnic ensemble"
-                loading="lazy"
-                width="864"
-                height="1152"
-              />
+              <picture>
+                <source srcset="assets/images/gallery-contemporary.webp" type="image/webp" />
+                <img
+                  src="assets/images/gallery-contemporary.jpg"
+                  alt="Modern warm ivory embroidered silk contemporary ethnic ensemble with sheer organza drape"
+                  loading="lazy"
+                  decoding="async"
+                  width="864"
+                  height="1152"
+                />
+              </picture>
             </div>
             <button
               type="button"
               class="showcase-media-zoom"
               data-lightbox
               data-src="assets/images/gallery-contemporary.jpg"
+              data-src-webp="assets/images/gallery-contemporary.webp"
               data-title="Contemporary Ethnic Silhouettes"
               data-category="03 · Contemporary Styling"
+              data-service="contemporary-ethnic"
               data-desc="Minimalist modern Indian silhouettes with clean architectural drapes and subtle tonal embroidery."
             >
               Inspect Closer
@@ -270,10 +311,11 @@
                 href="#"
                 class="btn btn--primary"
                 data-whatsapp
-                data-whatsapp-message="Hello IRA THREADS! I would like to enquire about your Contemporary Ethnic Wear designs."
+                data-whatsapp-context="contemporary-ethnic"
               >
                 Enquire About Contemporary Wear
               </a>
+              <a href="contact.html?service=contemporary-ethnic" class="btn btn--outline">Book a Styling Session</a>
             </div>
           </div>
         </div>
@@ -281,26 +323,32 @@
     </section>
 
     <!-- 04: Lehengas, Bridal & Occasion Wear -->
-    <section class="showcase-section section--stone" id="lehengas-occasion" data-collection-group="lehengas" aria-labelledby="cat-lehengas">
+    <section class="showcase-section section--stone temple-border-top" id="lehengas-occasion" data-collection-group="lehengas" data-wa-section="lehengas-occasion" aria-labelledby="cat-lehengas">
       <div class="container">
         <div class="showcase-layout showcase-layout--reverse reveal">
           <div class="showcase-media">
             <div class="showcase-media-inner">
-              <img
-                src="assets/images/collection-lehenga.jpg"
-                alt="Sample editorial portrait of a deep burgundy and antique gold hand-embroidered occasion lehenga"
-                loading="lazy"
-                width="840"
-                height="1120"
-              />
+              <picture>
+                <source srcset="assets/images/collection-lehenga.webp" type="image/webp" />
+                <img
+                  src="assets/images/collection-lehenga.jpg"
+                  alt="Deep burgundy raw silk occasion lehenga with antique gold embroidery and sheer organza dupatta"
+                  loading="lazy"
+                  decoding="async"
+                  width="840"
+                  height="1120"
+                />
+              </picture>
             </div>
             <button
               type="button"
               class="showcase-media-zoom"
               data-lightbox
               data-src="assets/images/collection-lehenga.jpg"
+              data-src-webp="assets/images/collection-lehenga.webp"
               data-title="Lehengas &amp; Occasion Wear"
               data-category="04 · Lehengas &amp; Bridal"
+              data-service="lehengas-occasion"
               data-desc="Sumptuous raw silk lehengas and bridal occasion silhouettes crafted with timeless artisanal detailing."
             >
               Inspect Closer
@@ -327,18 +375,20 @@
                 href="#"
                 class="btn btn--primary"
                 data-whatsapp
-                data-whatsapp-message="Hello IRA THREADS! I would like to enquire about your Lehengas and Bridal / Occasion Wear collections."
+                data-whatsapp-context="lehengas-occasion"
               >
-                Enquire About Occasion Wear
+                Enquire About Lehengas
               </a>
               <button
                 type="button"
                 class="btn btn--outline"
                 data-lightbox
                 data-src="assets/images/gallery-bridal.jpg"
+                data-src-webp="assets/images/gallery-bridal.webp"
                 data-title="Bridal Detailing Study"
                 data-category="04 · Bridal &amp; Occasion"
-                data-desc="Close-up appreciation of fine zari sleeve embroidery and sheer organza veil finishing."
+                data-service="lehengas-occasion"
+                data-desc="Close-up appreciation of fine antique zari embroidery and sheer organza veil finishing."
               >
                 Preview Bridal Detail
               </button>
@@ -349,26 +399,32 @@
     </section>
 
     <!-- 05: Custom Creations & Personalised Stitching -->
-    <section class="showcase-section" id="custom-creations" data-collection-group="custom" aria-labelledby="cat-custom">
+    <section class="showcase-section" id="custom-creations" data-collection-group="custom" data-wa-section="custom-creations" aria-labelledby="cat-custom">
       <div class="container">
         <div class="showcase-layout reveal">
           <div class="showcase-media">
             <div class="showcase-media-inner">
-              <img
-                src="assets/images/collection-custom.jpg"
-                alt="Sample editorial close-up of bespoke warm ivory silk-organza embroidery, scalloped borders, and sculpted flared sleeves"
-                loading="lazy"
-                width="780"
-                height="1040"
-              />
+              <picture>
+                <source srcset="assets/images/collection-custom.webp" type="image/webp" />
+                <img
+                  src="assets/images/collection-custom.jpg"
+                  alt="Bespoke warm ivory silk-organza embroidery with delicate scalloped borders and sculpted flared sleeves"
+                  loading="lazy"
+                  decoding="async"
+                  width="780"
+                  height="1040"
+                />
+              </picture>
             </div>
             <button
               type="button"
               class="showcase-media-zoom"
               data-lightbox
               data-src="assets/images/collection-custom.jpg"
+              data-src-webp="assets/images/collection-custom.webp"
               data-title="Custom Creations &amp; Personalised Stitching"
-              data-category="05 · Custom Designs"
+              data-category="05 · Custom Creations"
+              data-service="personalised-design"
               data-desc="Collaborative made-to-measure outfit design and custom stitching tailored to your personal vision."
             >
               Inspect Closer
@@ -395,10 +451,11 @@
                 href="#"
                 class="btn btn--primary"
                 data-whatsapp
-                data-whatsapp-message="Hello IRA THREADS! I have a custom outfit design in mind and would like to discuss bespoke stitching."
+                data-whatsapp-context="custom-creations"
               >
                 Start a Custom Enquiry
               </a>
+              <a href="contact.html?service=personalised-design" class="btn btn--outline">Share Your Vision</a>
               <a href="craft.html" class="text-link">
                 <span>See Our Design Process</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
@@ -409,8 +466,8 @@
           </div>
         </div>
 
-        <p class="editorial-note reveal" style="margin-top: 3.25rem;">
-          Note: Pricing, availability, and confirmed service scope are discussed directly during boutique consultation. Sample editorial photography is shown for layout preview and ready to be replaced with IRA THREADS' original collection photographs.
+        <p class="editorial-note reveal" style="margin-top: 3rem;">
+          Pricing, timelines, fabric options, and custom scope are confirmed directly during your personal consultation.
         </p>
       </div>
     </section>
@@ -425,7 +482,7 @@
         <p class="whisper-sub">Share your inspiration, occasion date, or fabric ideas with our Madhapur boutique.</p>
         <div class="cta-actions">
           <a href="contact.html" class="btn btn--ivory">Start Your Enquiry</a>
-          <a href="#" class="btn btn--outline-light" data-whatsapp>Message on WhatsApp</a>
+          <a href="#" class="btn btn--outline-light" data-whatsapp data-whatsapp-context="custom-creations">Message on WhatsApp</a>
         </div>
       </div>
     </section>
@@ -469,6 +526,7 @@
           <ul class="footer-links">
             <li><a href="collections.html#designer-blouses">Designer Blouses</a></li>
             <li><a href="collections.html#ethnic-festive">Ethnic &amp; Festive Wear</a></li>
+            <li><a href="collections.html#contemporary-ethnic">Contemporary Ethnic</a></li>
             <li><a href="collections.html#lehengas-occasion">Lehengas &amp; Occasion</a></li>
             <li><a href="collections.html#custom-creations">Custom Creations</a></li>
           </ul>
@@ -479,16 +537,17 @@
           <div class="footer-contact-list">
             <p>Madhapur, Hyderabad,<br />Telangana, India</p>
             <p>
-              <a href="#" data-whatsapp>
-                WhatsApp: <span data-whatsapp-display>+91 98765 43210 (Placeholder)</span>
+              <a href="#" data-whatsapp data-whatsapp-context="featured-collections">
+                <span data-whatsapp-display>Direct WhatsApp Concierge</span>
               </a>
             </p>
           </div>
+          <!-- Configure verified Instagram profile in js/script.js -> SITE_CONFIG.instagramUrl -->
           <div class="footer-social">
-            <a href="#" class="social-pill" data-instagram aria-label="IRA THREADS Instagram (Placeholder)">
+            <a href="#instagram-profile" class="social-pill" data-instagram aria-label="IRA THREADS Instagram">
               <span>Instagram</span>
             </a>
-            <a href="#" class="social-pill" data-whatsapp aria-label="Enquire with IRA THREADS on WhatsApp">
+            <a href="#" class="social-pill" data-whatsapp data-whatsapp-context="featured-collections" aria-label="Enquire with IRA THREADS on WhatsApp">
               <span>WhatsApp</span>
             </a>
           </div>
@@ -497,18 +556,18 @@
 
       <div class="footer-bottom">
         <p>&copy; <span data-year>2026</span> IRA THREADS. All rights reserved.</p>
-        <p>Madhapur, Hyderabad · Replace sample photography &amp; contact placeholders prior to launch.</p>
+        <p>Madhapur, Hyderabad, Telangana · Crafted with Elegance. Designed for You.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="#" class="whatsapp-float" data-whatsapp aria-label="Enquire with IRA THREADS on WhatsApp">
+  <!-- Floating Contextual WhatsApp Button -->
+  <a href="#" class="whatsapp-float" data-whatsapp data-whatsapp-dynamic aria-label="Enquire with IRA THREADS on WhatsApp">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
       <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
       <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.3.2.3.6.1.9l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.3-.2.7-.2.9.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3.1-.1a9.1 9.1 0 0 1-3.4-3.4c-.6-1.2-.6-2.3-.1-3.2Z" />
     </svg>
-    <span class="whatsapp-float-label">Enquire on WhatsApp</span>
+    <span class="whatsapp-float-label">Enquire · Collections</span>
   </a>
 
   <script src="js/script.js" defer></script>

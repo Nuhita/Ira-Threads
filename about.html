@@ -4,13 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us — IRA THREADS | Fashion Boutique in Madhapur, Hyderabad</title>
-  <meta name="description" content="Learn about IRA THREADS, a boutique in Madhapur, Hyderabad dedicated to refined Indian ethnic styling, individuality, and bespoke craftsmanship." />
+  <meta name="description" content="Learn about IRA THREADS, a luxury Indian fashion boutique in Madhapur, Hyderabad dedicated to refined ethnic styling, individuality, and bespoke craftsmanship." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#7B1D2C" />
+  <meta property="og:site_name" content="IRA THREADS" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About Us — IRA THREADS | Madhapur, Hyderabad" />
+  <meta property="og:description" content="Crafted with Elegance. Designed for You. Discover the philosophy and guiding values behind IRA THREADS in Madhapur, Hyderabad." />
+  <meta property="og:image" content="assets/images/about-atelier.jpg" />
+  <meta property="og:image:alt" content="IRA THREADS editorial portrait in warm sunlit ivory arches" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About IRA THREADS — Luxury Indian Fashion Boutique" />
+  <meta name="twitter:description" content="A calm, detail-led boutique in Madhapur, Hyderabad dedicated to modern Indian ethnic styling and custom tailoring." />
+  <meta name="twitter:image" content="assets/images/about-atelier.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body data-page-context="about">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Minimalist Gallery Header -->
@@ -37,7 +51,7 @@
       </nav>
 
       <div class="nav-right-group">
-        <a href="#" class="nav-cta" data-whatsapp>
+        <a href="#" class="nav-cta" data-whatsapp data-whatsapp-dynamic>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
             <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.3.2.3.6.1.9l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.3-.2.7-.2.9.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3.1-.1a9.1 9.1 0 0 1-3.4-3.4c-.6-1.2-.6-2.3-.1-3.2Z" />
@@ -71,14 +85,14 @@
       </ul>
     </nav>
     <div class="mobile-nav-footer">
-      <a href="#" class="btn btn--primary" data-whatsapp>Enquire on WhatsApp</a>
+      <a href="#" class="btn btn--primary" data-whatsapp data-whatsapp-context="about">Enquire on WhatsApp</a>
       <p class="mobile-nav-location">Madhapur, Hyderabad · Telangana, India</p>
     </div>
   </div>
 
   <main id="main-content">
     <!-- Page Hero -->
-    <section class="page-hero">
+    <section class="page-hero" data-wa-section="about">
       <div class="container page-hero-grid">
         <div>
           <span class="editorial-tag">About IRA THREADS</span>
@@ -98,25 +112,26 @@
     </section>
 
     <!-- Wide Atelier Visual -->
-    <section aria-label="Boutique Atmosphere Preview">
+    <section aria-label="Boutique Atmosphere Showcase">
       <div class="container">
         <div class="wide-feature-image reveal">
-          <img
-            src="assets/images/about-atelier.jpg"
-            alt="Sample editorial portrait showcasing serene warm ivory sunlit arches and minimalist contemporary Indian styling"
-            loading="lazy"
-            width="1280"
-            height="720"
-          />
+          <picture>
+            <source srcset="assets/images/about-atelier.webp" type="image/webp" />
+            <img
+              src="assets/images/about-atelier.jpg"
+              alt="Serene sunlit ivory portrait showcasing refined modern Indian embroidery and understated elegance"
+              loading="eager"
+              decoding="async"
+              width="1280"
+              height="720"
+            />
+          </picture>
         </div>
-        <p class="editorial-note reveal" style="margin-top: 1.1rem;">
-          Sample editorial campaign photography — replace with verified photographs of the IRA THREADS boutique and studio in Madhapur, Hyderabad.
-        </p>
       </div>
     </section>
 
-    <!-- Essence & Editable Boutique Story -->
-    <section class="section" aria-labelledby="essence-heading">
+    <!-- Essence & Editable Boutique History / Founder's Story -->
+    <section class="section" data-wa-section="about" aria-labelledby="essence-heading">
       <div class="container">
         <div class="about-split">
           <div class="reveal">
@@ -135,33 +150,47 @@
             </p>
           </div>
 
-          <!-- Explicitly Marked Editable Placeholders (Zero Invented Facts) -->
-          <div class="reveal reveal-delay-1" style="display: flex; flex-direction: column; gap: 1.65rem;">
-            <div class="placeholder-box">
-              <span class="placeholder-tag">Editable Placeholder · Our Story</span>
-              <h3 class="display-sm" style="margin-bottom: 0.7rem;">The Beginning of IRA THREADS</h3>
-              <p style="font-size: 0.92rem; color: var(--ink-muted);">
-                [Replace this section with IRA THREADS' verified founding story, the inspiration behind the boutique's name, and the year the Madhapur studio opened. No unverified dates or milestones are invented here.]
+          <!--
+            ===================================================================
+            EDITABLE EDITORIAL SECTIONS (ZERO INVENTED BUSINESS FACTS)
+            Replace the paragraph text inside #boutique-history and
+            #founders-story below with verified IRA THREADS history and
+            founder's message once approved.
+            ===================================================================
+          -->
+          <div class="reveal reveal-delay-1" style="display: flex; flex-direction: column; gap: 1.75rem;">
+            <!-- EDITABLE SECTION: BOUTIQUE HISTORY -->
+            <article class="editorial-story-card" id="boutique-history" aria-labelledby="history-heading">
+              <span class="editorial-story-tag">Boutique History</span>
+              <h3 class="display-sm" id="history-heading" style="margin-bottom: 0.7rem;">
+                The Beginning of IRA THREADS
+              </h3>
+              <p style="font-size: 0.93rem; color: var(--ink-muted); line-height: 1.75;">
+                This space is reserved for the verified story of IRA THREADS — the inspiration behind the house name, our beginnings in Madhapur, Hyderabad, and the heritage that continues to shape our boutique.
               </p>
-            </div>
+              <p class="editorial-story-meta">
+                Boutique chronicle · Ready to be updated with verified milestones in the founder's own words.
+              </p>
+            </article>
 
-            <div class="placeholder-box">
-              <span class="placeholder-tag">Editable Placeholder · Founder's Note</span>
-              <h3 class="display-sm" style="margin-bottom: 0.7rem;">A Note from the Creative Lead</h3>
-              <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 0.85rem;">
-                "[Insert a verified personal message from the founder or designer of IRA THREADS sharing their love for Indian textiles, bespoke craftsmanship, and styling philosophy.]"
+            <!-- EDITABLE SECTION: FOUNDER'S STORY -->
+            <article class="editorial-story-card editorial-story-card--crimson" id="founders-story" aria-labelledby="founder-heading">
+              <span class="editorial-story-tag">Founder's Story</span>
+              <h3 class="display-sm" id="founder-heading" style="margin-bottom: 0.7rem;">
+                A Personal Note from the Creative Lead
+              </h3>
+              <p style="font-size: 0.93rem; color: var(--ink-muted); line-height: 1.75;">
+                This editorial space is dedicated to a personal note from the founder of IRA THREADS — sharing their creative journey, appreciation for Indian textiles, and vision for bespoke styling.
               </p>
-              <p style="font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);">
-                — [Founder / Designer Name, IRA THREADS]
-              </p>
-            </div>
+              <p class="editorial-story-signoff">— Founder, IRA THREADS</p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Core Pillars -->
-    <section class="section section--stone" aria-labelledby="values-heading">
+    <section class="section section--stone temple-border-top" aria-labelledby="values-heading">
       <div class="container">
         <div class="section-header reveal">
           <div class="section-header-copy">
@@ -198,7 +227,7 @@
     </section>
 
     <!-- Visit the Boutique -->
-    <section class="section" aria-labelledby="visit-heading">
+    <section class="section" data-wa-section="about" aria-labelledby="visit-heading">
       <div class="container">
         <div class="about-split reveal">
           <div>
@@ -210,18 +239,22 @@
               We invite you to connect with IRA THREADS in Madhapur, Hyderabad to explore fabrics, discuss custom silhouettes, or plan your next celebration wardrobe.
             </p>
           </div>
-          <div class="placeholder-box">
-            <span class="placeholder-tag">Editable Boutique Details</span>
-            <p style="margin-bottom: 0.85rem; color: var(--ink);">
-              <strong>Location:</strong> Madhapur, Hyderabad, Telangana, India<br />
-              <span style="font-size: 0.86rem; color: var(--ink-subtle);">[Add full street address, landmark, and studio floor here once confirmed]</span>
+          <!-- Hydrated from SITE_CONFIG in js/script.js once studio address & hours are confirmed -->
+          <div class="editorial-story-card">
+            <span class="editorial-story-tag">Boutique Concierge</span>
+            <p style="margin-bottom: 0.9rem; color: var(--ink);">
+              <strong>Location:</strong> <span data-studio-address>Madhapur, Hyderabad, Telangana, India</span>
+            </p>
+            <p class="contact-inline-note" data-studio-address-note style="margin-top: -0.45rem; margin-bottom: 1rem;">
+              Exact studio directions and appointment guidance are shared directly upon WhatsApp enquiry.
             </p>
             <p style="margin-bottom: 1.4rem; color: var(--ink);">
-              <strong>Boutique Hours:</strong> [Add verified opening days &amp; appointment timings]
+              <strong>Consultations:</strong> <span data-studio-hours>By personal enquiry &amp; consultation — connect on WhatsApp to plan your visit.</span>
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.85rem;">
               <a href="contact.html" class="btn btn--primary btn--sm">Contact &amp; Enquiry</a>
-              <a href="#" class="btn btn--outline btn--sm" data-whatsapp>Message on WhatsApp</a>
+              <a href="#" class="btn btn--outline btn--sm" data-whatsapp data-whatsapp-context="about">Message on WhatsApp</a>
+              <a href="#" class="btn btn--outline btn--sm" data-studio-map hidden>View Directions</a>
             </div>
           </div>
         </div>
@@ -282,6 +315,7 @@
           <ul class="footer-links">
             <li><a href="collections.html#designer-blouses">Designer Blouses</a></li>
             <li><a href="collections.html#ethnic-festive">Ethnic &amp; Festive Wear</a></li>
+            <li><a href="collections.html#contemporary-ethnic">Contemporary Ethnic</a></li>
             <li><a href="collections.html#lehengas-occasion">Lehengas &amp; Occasion</a></li>
             <li><a href="collections.html#custom-creations">Custom Creations</a></li>
           </ul>
@@ -292,16 +326,17 @@
           <div class="footer-contact-list">
             <p>Madhapur, Hyderabad,<br />Telangana, India</p>
             <p>
-              <a href="#" data-whatsapp>
-                WhatsApp: <span data-whatsapp-display>+91 98765 43210 (Placeholder)</span>
+              <a href="#" data-whatsapp data-whatsapp-context="about">
+                <span data-whatsapp-display>Direct WhatsApp Concierge</span>
               </a>
             </p>
           </div>
+          <!-- Configure verified Instagram profile in js/script.js -> SITE_CONFIG.instagramUrl -->
           <div class="footer-social">
-            <a href="#" class="social-pill" data-instagram aria-label="IRA THREADS Instagram (Placeholder)">
+            <a href="#instagram-profile" class="social-pill" data-instagram aria-label="IRA THREADS Instagram">
               <span>Instagram</span>
             </a>
-            <a href="#" class="social-pill" data-whatsapp aria-label="Enquire with IRA THREADS on WhatsApp">
+            <a href="#" class="social-pill" data-whatsapp data-whatsapp-context="about" aria-label="Enquire with IRA THREADS on WhatsApp">
               <span>WhatsApp</span>
             </a>
           </div>
@@ -310,18 +345,18 @@
 
       <div class="footer-bottom">
         <p>&copy; <span data-year>2026</span> IRA THREADS. All rights reserved.</p>
-        <p>Madhapur, Hyderabad · Replace sample photography &amp; contact placeholders prior to launch.</p>
+        <p>Madhapur, Hyderabad, Telangana · Crafted with Elegance. Designed for You.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="#" class="whatsapp-float" data-whatsapp aria-label="Enquire with IRA THREADS on WhatsApp">
+  <!-- Floating Contextual WhatsApp Button -->
+  <a href="#" class="whatsapp-float" data-whatsapp data-whatsapp-dynamic aria-label="Enquire with IRA THREADS on WhatsApp">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
       <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
       <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.3.2.3.6.1.9l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.3-.2.7-.2.9.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3.1-.1a9.1 9.1 0 0 1-3.4-3.4c-.6-1.2-.6-2.3-.1-3.2Z" />
     </svg>
-    <span class="whatsapp-float-label">Enquire on WhatsApp</span>
+    <span class="whatsapp-float-label">Enquire · Boutique Visit</span>
   </a>
 
   <script src="js/script.js" defer></script>

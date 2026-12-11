@@ -5,12 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Our Craft — IRA THREADS | Bespoke Indian Fashion Boutique, Hyderabad</title>
   <meta name="description" content="Discover the artistry behind IRA THREADS in Madhapur, Hyderabad — from the art of design and fine hand detailing to personalised creations shaped from inspiration to finished outfit." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#7B1D2C" />
+  <meta property="og:site_name" content="IRA THREADS" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our Craft — IRA THREADS | Every Detail Tells a Story" />
+  <meta property="og:description" content="Explore how IRA THREADS unites Indian textile heritage, fine embroidery detailing, and collaborative bespoke tailoring in Hyderabad." />
+  <meta property="og:image" content="assets/images/craft-embroidery.jpg" />
+  <meta property="og:image:alt" content="Fine antique champagne-gold hand embroidery on deep burgundy silk at IRA THREADS" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Our Craft — IRA THREADS | Madhapur, Hyderabad" />
+  <meta name="twitter:description" content="Thoughtful design, tactile Indian textiles, and patient hand-finishing tailored around you." />
+  <meta name="twitter:image" content="assets/images/craft-embroidery.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body data-page-context="craft">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Minimalist Gallery Header -->
@@ -37,7 +51,7 @@
       </nav>
 
       <div class="nav-right-group">
-        <a href="#" class="nav-cta" data-whatsapp>
+        <a href="#" class="nav-cta" data-whatsapp data-whatsapp-dynamic>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
             <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.3.2.3.6.1.9l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.3-.2.7-.2.9.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3.1-.1a9.1 9.1 0 0 1-3.4-3.4c-.6-1.2-.6-2.3-.1-3.2Z" />
@@ -71,14 +85,14 @@
       </ul>
     </nav>
     <div class="mobile-nav-footer">
-      <a href="#" class="btn btn--primary" data-whatsapp>Enquire on WhatsApp</a>
+      <a href="#" class="btn btn--primary" data-whatsapp data-whatsapp-context="craft">Enquire on WhatsApp</a>
       <p class="mobile-nav-location">Madhapur, Hyderabad · Telangana, India</p>
     </div>
   </div>
 
   <main id="main-content">
     <!-- Poster Page Hero -->
-    <section class="page-hero">
+    <section class="page-hero" data-wa-section="craft">
       <div class="container page-hero-grid">
         <div>
           <span class="editorial-tag">The Atelier Story</span>
@@ -100,17 +114,36 @@
     <div class="stitch-divider" aria-hidden="true"><span class="stitch-divider-dot"></span></div>
 
     <!-- Chapter 1: The Art of Design -->
-    <section class="section" aria-labelledby="art-of-design">
+    <section class="section" data-wa-section="craft" aria-labelledby="art-of-design">
       <div class="container">
         <div class="story-chapter reveal">
           <div class="story-media">
-            <img
-              src="assets/images/craft-sketch.jpg"
-              alt="Sample editorial study of sculpted keyhole neckline, sheer embroidered organza cape sleeves, and balanced drape proportions"
-              loading="lazy"
-              width="960"
-              height="720"
-            />
+            <div class="story-media-inner">
+              <picture>
+                <source srcset="assets/images/craft-sketch.webp" type="image/webp" />
+                <img
+                  src="assets/images/craft-sketch.jpg"
+                  alt="Editorial study of a sculpted keyhole neckline, sheer embroidered organza sleeves, and balanced drape proportions"
+                  loading="eager"
+                  decoding="async"
+                  width="960"
+                  height="720"
+                />
+              </picture>
+            </div>
+            <button
+              type="button"
+              class="showcase-media-zoom"
+              data-lightbox
+              data-src="assets/images/craft-sketch.jpg"
+              data-src-webp="assets/images/craft-sketch.webp"
+              data-title="The Art of Design &amp; Proportion"
+              data-category="Chapter 01 · Our Craft"
+              data-service="personalised-design"
+              data-desc="Harmonising neckline geometry, sheer embroidered organza sleeves, and natural drape proportions."
+            >
+              Inspect Closer
+            </button>
           </div>
           <div class="story-body">
             <span class="editorial-tag">Chapter 01</span>
@@ -132,17 +165,36 @@
     </section>
 
     <!-- Chapter 2: Craftsmanship and Detailing -->
-    <section class="section section--paper" aria-labelledby="craftsmanship-detailing">
+    <section class="section section--paper" data-wa-section="craft" aria-labelledby="craftsmanship-detailing">
       <div class="container">
         <div class="story-chapter story-chapter--reverse reveal">
           <div class="story-media">
-            <img
-              src="assets/images/craft-embroidery.jpg"
-              alt="Sample editorial macro of champagne-gold zardozi embroidery on deep burgundy raw silk and sheer gold-edged organza dupatta"
-              loading="lazy"
-              width="880"
-              height="660"
-            />
+            <div class="story-media-inner">
+              <picture>
+                <source srcset="assets/images/craft-embroidery.webp" type="image/webp" />
+                <img
+                  src="assets/images/craft-embroidery.jpg"
+                  alt="Close-up of champagne-gold zardozi embroidery on deep burgundy raw silk and sheer gold-edged organza dupatta"
+                  loading="lazy"
+                  decoding="async"
+                  width="880"
+                  height="660"
+                />
+              </picture>
+            </div>
+            <button
+              type="button"
+              class="showcase-media-zoom"
+              data-lightbox
+              data-src="assets/images/craft-embroidery.jpg"
+              data-src-webp="assets/images/craft-embroidery.webp"
+              data-title="Artisanal Zardozi &amp; Surface Detailing"
+              data-category="Chapter 02 · Craftsmanship"
+              data-service="designer-blouses"
+              data-desc="Fine metallic thread and hand-worked accents balanced to catch warm light without overwhelming the weave."
+            >
+              Inspect Closer
+            </button>
           </div>
           <div class="story-body">
             <span class="editorial-tag">Chapter 02</span>
@@ -164,13 +216,32 @@
         <!-- Secondary Textile Interlude -->
         <div class="story-chapter reveal" style="margin-top: clamp(3.5rem, 6vw, 5.25rem);">
           <div class="story-media">
-            <img
-              src="assets/images/craft-fabrics.jpg"
-              alt="Sample textile study of luminous warm ivory and champagne-gold tissue silk pleats with wide handwoven zari borders and tassels"
-              loading="lazy"
-              width="880"
-              height="660"
-            />
+            <div class="story-media-inner">
+              <picture>
+                <source srcset="assets/images/craft-fabrics.webp" type="image/webp" />
+                <img
+                  src="assets/images/craft-fabrics.jpg"
+                  alt="Luminous warm ivory and champagne-gold tissue silk pleats with wide handwoven zari borders and hand-knotted tassels"
+                  loading="lazy"
+                  decoding="async"
+                  width="880"
+                  height="660"
+                />
+              </picture>
+            </div>
+            <button
+              type="button"
+              class="showcase-media-zoom"
+              data-lightbox
+              data-src="assets/images/craft-fabrics.jpg"
+              data-src-webp="assets/images/craft-fabrics.webp"
+              data-title="Honouring the Weave &amp; Tissue Silk Drape"
+              data-category="Material Curations"
+              data-service="half-sarees-festive"
+              data-desc="Luminous tissue silk pleats accented by woven zari borders and delicate hand-finished tassels."
+            >
+              Inspect Closer
+            </button>
           </div>
           <div class="story-body">
             <span class="editorial-tag">Material Curations</span>
@@ -178,26 +249,42 @@
             <p>
               Each textile brings its own voice. Pairing contrasting weights — such as structured silk blouses with translucent tissue drapes or rich heritage borders with understated bodies — allows the natural beauty of Indian fabrics to lead every composition.
             </p>
-            <p class="editorial-note">
-              Sample craft photography shown for preview. Replace with IRA THREADS' behind-the-scenes studio imagery before launch.
-            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Chapter 3: Personalised Creations -->
-    <section class="section" aria-labelledby="personalised-creations">
+    <section class="section" data-wa-section="custom-creations" aria-labelledby="personalised-creations">
       <div class="container">
         <div class="story-chapter reveal">
           <div class="story-media story-media--portrait">
-            <img
-              src="assets/images/collection-custom.jpg"
-              alt="Sample editorial portrait detailing custom warm ivory embroidery, structured organza sleeves, and tailored drape"
-              loading="lazy"
-              width="780"
-              height="1040"
-            />
+            <div class="story-media-inner">
+              <picture>
+                <source srcset="assets/images/collection-custom.webp" type="image/webp" />
+                <img
+                  src="assets/images/collection-custom.jpg"
+                  alt="Custom warm ivory embroidery with structured organza flared sleeves and finely bordered tailored drape"
+                  loading="lazy"
+                  decoding="async"
+                  width="780"
+                  height="1040"
+                />
+              </picture>
+            </div>
+            <button
+              type="button"
+              class="showcase-media-zoom"
+              data-lightbox
+              data-src="assets/images/collection-custom.jpg"
+              data-src-webp="assets/images/collection-custom.webp"
+              data-title="Personalised Custom Creations"
+              data-category="Chapter 03 · Bespoke Tailoring"
+              data-service="personalised-design"
+              data-desc="Attentive collaboration around neckline geometry, sleeve comfort, and tonal hand-finishing."
+            >
+              Inspect Closer
+            </button>
           </div>
           <div class="story-body">
             <span class="editorial-tag">Chapter 03</span>
@@ -213,15 +300,16 @@
             <p>
               Whether you bring a cherished saree seeking its ideal designer blouse or an inspiration reference for a bespoke occasion ensemble, we shape the garment to honour your vision.
             </p>
-            <div style="margin-top: 2rem;">
+            <div class="showcase-actions" style="margin-top: 2rem;">
               <a
                 href="#"
                 class="btn btn--primary"
                 data-whatsapp
-                data-whatsapp-message="Hello IRA THREADS! I would like to discuss a personalised custom creation."
+                data-whatsapp-context="custom-creations"
               >
                 Discuss a Custom Piece
               </a>
+              <a href="contact.html?service=personalised-design" class="btn btn--outline">Start an Enquiry</a>
             </div>
           </div>
         </div>
@@ -229,7 +317,7 @@
     </section>
 
     <!-- Chapter 4: From Inspiration to Outfit -->
-    <section class="section section--stone" aria-labelledby="inspiration-to-outfit">
+    <section class="section section--stone temple-border-top" data-wa-section="craft" aria-labelledby="inspiration-to-outfit">
       <div class="container">
         <div class="section-header section-header--center reveal">
           <span class="editorial-tag editorial-tag--center">Chapter 04</span>
@@ -241,38 +329,96 @@
           </p>
         </div>
 
-        <div class="journey-grid reveal">
-          <article class="journey-step">
-            <span class="journey-step-num">STAGE 01</span>
-            <h3>Consultation &amp; Vision</h3>
-            <p>
-              Share your occasion, silhouette preferences, inspiration references, or existing saree/textile in a dedicated one-on-one conversation.
-            </p>
-          </article>
+        <div class="journey-stage-wrap reveal">
+          <!-- Winding Silk Craft Thread Connecting the 4 Stages -->
+          <div class="journey-thread-track" aria-hidden="true">
+            <svg viewBox="0 0 1200 44" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                class="journey-thread-line"
+                d="M 145 24 C 245 6, 355 40, 448 22 C 545 4, 655 38, 752 22 C 850 6, 955 38, 1055 22"
+              />
+              <g transform="translate(145, 24)">
+                <circle class="journey-thread-node" r="6" />
+                <circle class="journey-thread-node-core" r="2.2" />
+              </g>
+              <g transform="translate(448, 22)">
+                <circle class="journey-thread-node" r="6" />
+                <circle class="journey-thread-node-core" r="2.2" />
+              </g>
+              <g transform="translate(752, 22)">
+                <circle class="journey-thread-node" r="6" />
+                <circle class="journey-thread-node-core" r="2.2" />
+              </g>
+              <g transform="translate(1055, 22)">
+                <circle class="journey-thread-node" r="6" />
+                <circle class="journey-thread-node-core" r="2.2" />
+              </g>
+            </svg>
+          </div>
 
-          <article class="journey-step">
-            <span class="journey-step-num">STAGE 02</span>
-            <h3>Fabric &amp; Detail Curation</h3>
-            <p>
-              Finalise colour harmonies, fabric textures, neckline geometry, sleeve proportions, and surface embroidery direction suited to your style.
-            </p>
-          </article>
+          <div class="journey-grid">
+            <article class="journey-step">
+              <div class="journey-step-head">
+                <span class="journey-step-num">STAGE 01</span>
+                <span class="journey-step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3v18M5 8c3.5 2.5 10.5 2.5 14 0M5 16c3.5-2.5 10.5-2.5 14 0" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Consultation &amp; Vision</h3>
+              <p>
+                Share your occasion, silhouette preferences, inspiration references, or existing saree/textile in a dedicated one-on-one conversation.
+              </p>
+            </article>
 
-          <article class="journey-step">
-            <span class="journey-step-num">STAGE 03</span>
-            <h3>Tailoring &amp; Detailing</h3>
-            <p>
-              Precise pattern drafting, careful hand-worked embellishments, and unhurried stitching bring structure and delicacy together.
-            </p>
-          </article>
+            <article class="journey-step">
+              <div class="journey-step-head">
+                <span class="journey-step-num">STAGE 02</span>
+                <span class="journey-step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="7" />
+                    <path d="M7.5 8.5c3 1.5 6 1.5 9 0M7.5 15.5c3-1.5 6-1.5 9 0M12 5v14" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Fabric &amp; Detail Curation</h3>
+              <p>
+                Finalise colour harmonies, fabric textures, neckline geometry, sleeve proportions, and surface embroidery direction suited to your style.
+              </p>
+            </article>
 
-          <article class="journey-step">
-            <span class="journey-step-num">STAGE 04</span>
-            <h3>Fitting &amp; Final Finish</h3>
-            <p>
-              Every seam, drape, and closure is refined for poise and comfort so your finished outfit feels effortlessly made for you.
-            </p>
-          </article>
+            <article class="journey-step">
+              <div class="journey-step-head">
+                <span class="journey-step-num">STAGE 03</span>
+                <span class="journey-step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 7h16M4 17h16M8 4v16M16 4v16" />
+                    <path d="M8 12h8" stroke-dasharray="2 2" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Tailoring &amp; Detailing</h3>
+              <p>
+                Precise pattern drafting, careful hand-worked embellishments, and unhurried stitching bring structure and delicacy together.
+              </p>
+            </article>
+
+            <article class="journey-step">
+              <div class="journey-step-head">
+                <span class="journey-step-num">STAGE 04</span>
+                <span class="journey-step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3l3.2 6.8L22 12l-6.8 2.2L12 21l-3.2-6.8L2 12l6.8-2.2L12 3Z" />
+                  </svg>
+                </span>
+              </div>
+              <h3>Fitting &amp; Final Finish</h3>
+              <p>
+                Every seam, drape, and closure is refined for poise and comfort so your finished outfit feels effortlessly made for you.
+              </p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -331,6 +477,7 @@
           <ul class="footer-links">
             <li><a href="collections.html#designer-blouses">Designer Blouses</a></li>
             <li><a href="collections.html#ethnic-festive">Ethnic &amp; Festive Wear</a></li>
+            <li><a href="collections.html#contemporary-ethnic">Contemporary Ethnic</a></li>
             <li><a href="collections.html#lehengas-occasion">Lehengas &amp; Occasion</a></li>
             <li><a href="collections.html#custom-creations">Custom Creations</a></li>
           </ul>
@@ -341,16 +488,17 @@
           <div class="footer-contact-list">
             <p>Madhapur, Hyderabad,<br />Telangana, India</p>
             <p>
-              <a href="#" data-whatsapp>
-                WhatsApp: <span data-whatsapp-display>+91 98765 43210 (Placeholder)</span>
+              <a href="#" data-whatsapp data-whatsapp-context="craft">
+                <span data-whatsapp-display>Direct WhatsApp Concierge</span>
               </a>
             </p>
           </div>
+          <!-- Configure verified Instagram profile in js/script.js -> SITE_CONFIG.instagramUrl -->
           <div class="footer-social">
-            <a href="#" class="social-pill" data-instagram aria-label="IRA THREADS Instagram (Placeholder)">
+            <a href="#instagram-profile" class="social-pill" data-instagram aria-label="IRA THREADS Instagram">
               <span>Instagram</span>
             </a>
-            <a href="#" class="social-pill" data-whatsapp aria-label="Enquire with IRA THREADS on WhatsApp">
+            <a href="#" class="social-pill" data-whatsapp data-whatsapp-context="craft" aria-label="Enquire with IRA THREADS on WhatsApp">
               <span>WhatsApp</span>
             </a>
           </div>
@@ -359,18 +507,18 @@
 
       <div class="footer-bottom">
         <p>&copy; <span data-year>2026</span> IRA THREADS. All rights reserved.</p>
-        <p>Madhapur, Hyderabad · Replace sample photography &amp; contact placeholders prior to launch.</p>
+        <p>Madhapur, Hyderabad, Telangana · Crafted with Elegance. Designed for You.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="#" class="whatsapp-float" data-whatsapp aria-label="Enquire with IRA THREADS on WhatsApp">
+  <!-- Floating Contextual WhatsApp Button -->
+  <a href="#" class="whatsapp-float" data-whatsapp data-whatsapp-dynamic aria-label="Enquire with IRA THREADS on WhatsApp">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
       <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
       <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.3.2.3.6.1.9l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.3-.2.7-.2.9.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3.1-.1a9.1 9.1 0 0 1-3.4-3.4c-.6-1.2-.6-2.3-.1-3.2Z" />
     </svg>
-    <span class="whatsapp-float-label">Enquire on WhatsApp</span>
+    <span class="whatsapp-float-label">Enquire · Our Craft</span>
   </a>
 
   <script src="js/script.js" defer></script>
